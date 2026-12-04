@@ -32,7 +32,7 @@ Publish the website in the LocalHost.
 
 ## PROGRAM :
 ```
-
+boot.html
 <html>
 <head>
     <title>Weekly Time Table</title>
